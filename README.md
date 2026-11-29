@@ -1,5 +1,7 @@
 <div align="center">
 
+![Jude K. Ramcharitar — research terminal](assets/terminal-banner.svg)
+
 # Jude Kriel Ramcharitar
 
 **QUANTITATIVE RESEARCH · MARKET MICROSTRUCTURE · APPLIED MACHINE LEARNING**
@@ -73,6 +75,35 @@ SIMPLE BASELINE ──► FEATURE ENGINEERING
 
 I care about **what a model learns, whether the signal survives realistic evaluation, and where the result breaks down**.
 
+
+## Project showcase
+
+| Project | Focus |
+| :--- | :--- |
+| [J.U.D.E. Terminal](https://github.com/juderamcharitar/J.U.D.E.-Terminal-Showcase) | Quantitative research platform |
+| [Market making research](https://github.com/juderamcharitar/latency-compensating-mm) | Microstructure and quote crossing |
+| [Micro exchange](https://github.com/juderamcharitar/micro-exchange-cpp) | Exchange simulation in C++ |
+| [Order book imbalance](https://github.com/juderamcharitar/kraken-order-book-imbalance-research) | Market microstructure |
+| [Options pricing](https://github.com/juderamcharitar/options-pricing-lab) | Derivatives modeling |
+| [Portfolio intelligence](https://github.com/juderamcharitar/portfolio-intelligence-dashboard) | Portfolio analytics |
+| [Neural network](https://github.com/juderamcharitar/neural-network-from-scratch) | ML fundamentals |
+| [Fraud detection](https://github.com/juderamcharitar/fraud-detection-laboratory) | Applied ML |
+| [Earnings sentiment](https://github.com/juderamcharitar/earnings-sentiment-lab) | Financial NLP |
+| [Wave equation](https://github.com/juderamcharitar/wave-equation-simulator) | Numerical simulation |
+| [Stochastic lab](https://github.com/juderamcharitar/stochastic-lab) | Stochastic modeling |
+| [Trade arrivals](https://github.com/juderamcharitar/BTCUSDT-Trade-Arrival-Research) | Crypto market research |
+| [Macro event liquidity](https://github.com/juderamcharitar/kraken-btc-macro-event-liquidity) | Event-driven liquidity research |
+
+## Activity observatory
+
+![Contribution city](assets/contribution-city.svg)
+
+![Quark, activity-based code companion](assets/code-pet.svg)
+
+The city and companion use GitHub contribution data when the scheduled refresh succeeds. Quark's level changes with trailing-year activity.
+
+---
+
 ## Beyond the order book
 
 | Focus | What I work on |
@@ -85,6 +116,8 @@ I care about **what a model learns, whether the signal survives realistic evalua
 ### [Explore my personal portfolio ↗](https://jude-ramcharitar.netlify.app/)
 
 Financial research, AI, entrepreneurship, and software projects in one place.
+
+![Researcher identity card](assets/identity-card.svg)
 
 ## Tools & methods
 
