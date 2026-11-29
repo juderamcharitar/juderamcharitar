@@ -18,7 +18,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-city.svg assets/code-pet.svg
+          git add assets/activity-city-live.svg assets/quark-live.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile artwork"
             git push
