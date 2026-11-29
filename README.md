@@ -1,20 +1,38 @@
 <div align="center">
 
-![Jude K. Ramcharitar — research terminal](assets/terminal-banner.svg)
+![Jude K. Ramcharitar — trading terminal](assets/trader-banner.svg)
 
 # Jude Kriel Ramcharitar
 
-**QUANTITATIVE RESEARCH · MARKET MICROSTRUCTURE · APPLIED MACHINE LEARNING**
+**QUANTITATIVE TRADER · ALGORITHMIC TRADING · APPLIED AI**
 
 Carnegie Mellon University · Business Administration, AI in Business · 2029
 
-*I turn market questions into measurable experiments — from order-book data to out-of-sample evaluation.*
+*I develop systematic trading ideas, test market signals and build tools for execution, portfolio analysis and risk management.*
 
 [Research paper](https://github.com/juderamcharitar/latency-compensating-mm/blob/main/paper_v4/main.pdf) · [Research code](https://github.com/juderamcharitar/latency-compensating-mm) · [Portfolio ↗](https://jude-ramcharitar.netlify.app/) · [Contact](mailto:j.k.ramcharitar@gmail.com)
 
 </div>
 
 ---
+
+## Project showcase
+
+| Project | Focus |
+| :--- | :--- |
+| [J.U.D.E. Terminal](https://github.com/juderamcharitar/J.U.D.E.-Terminal-Showcase) | Quantitative research platform |
+| [Market making research](https://github.com/juderamcharitar/latency-compensating-mm) | Microstructure and quote crossing |
+| [Micro exchange](https://github.com/juderamcharitar/micro-exchange-cpp) | Exchange simulation in C++ |
+| [Order book imbalance](https://github.com/juderamcharitar/kraken-order-book-imbalance-research) | Market microstructure |
+| [Options pricing](https://github.com/juderamcharitar/options-pricing-lab) | Derivatives modeling |
+| [Portfolio intelligence](https://github.com/juderamcharitar/portfolio-intelligence-dashboard) | Portfolio analytics |
+| [Neural network](https://github.com/juderamcharitar/neural-network-from-scratch) | ML fundamentals |
+| [Fraud detection](https://github.com/juderamcharitar/fraud-detection-laboratory) | Applied ML |
+| [Earnings sentiment](https://github.com/juderamcharitar/earnings-sentiment-lab) | Financial NLP |
+| [Wave equation](https://github.com/juderamcharitar/wave-equation-simulator) | Numerical simulation |
+| [Stochastic lab](https://github.com/juderamcharitar/stochastic-lab) | Stochastic modeling |
+| [Trade arrivals](https://github.com/juderamcharitar/BTCUSDT-Trade-Arrival-Research) | Crypto market research |
+| [Macro event liquidity](https://github.com/juderamcharitar/kraken-btc-macro-event-liquidity) | Event-driven liquidity research |
 
 ## Flagship research
 
@@ -76,24 +94,6 @@ SIMPLE BASELINE ──► FEATURE ENGINEERING
 I care about **what a model learns, whether the signal survives realistic evaluation, and where the result breaks down**.
 
 
-## Project showcase
-
-| Project | Focus |
-| :--- | :--- |
-| [J.U.D.E. Terminal](https://github.com/juderamcharitar/J.U.D.E.-Terminal-Showcase) | Quantitative research platform |
-| [Market making research](https://github.com/juderamcharitar/latency-compensating-mm) | Microstructure and quote crossing |
-| [Micro exchange](https://github.com/juderamcharitar/micro-exchange-cpp) | Exchange simulation in C++ |
-| [Order book imbalance](https://github.com/juderamcharitar/kraken-order-book-imbalance-research) | Market microstructure |
-| [Options pricing](https://github.com/juderamcharitar/options-pricing-lab) | Derivatives modeling |
-| [Portfolio intelligence](https://github.com/juderamcharitar/portfolio-intelligence-dashboard) | Portfolio analytics |
-| [Neural network](https://github.com/juderamcharitar/neural-network-from-scratch) | ML fundamentals |
-| [Fraud detection](https://github.com/juderamcharitar/fraud-detection-laboratory) | Applied ML |
-| [Earnings sentiment](https://github.com/juderamcharitar/earnings-sentiment-lab) | Financial NLP |
-| [Wave equation](https://github.com/juderamcharitar/wave-equation-simulator) | Numerical simulation |
-| [Stochastic lab](https://github.com/juderamcharitar/stochastic-lab) | Stochastic modeling |
-| [Trade arrivals](https://github.com/juderamcharitar/BTCUSDT-Trade-Arrival-Research) | Crypto market research |
-| [Macro event liquidity](https://github.com/juderamcharitar/kraken-btc-macro-event-liquidity) | Event-driven liquidity research |
-
 ## Activity observatory
 
 ![Contribution city](assets/activity-city-live.svg)
@@ -117,7 +117,7 @@ The city and companion use GitHub contribution data when the scheduled refresh s
 
 Financial research, AI, entrepreneurship, and software projects in one place.
 
-![Researcher identity card](assets/identity-card.svg)
+![Quantitative trader identity card](assets/trader-identity.svg)
 
 ## Tools & methods
 
@@ -130,7 +130,7 @@ Financial research, AI, entrepreneurship, and software projects in one place.
 
 <div align="center">
 
-**Interested in quantitative trading, market microstructure, AI, and research-driven decision-making.**
+**Quantitative trading, market microstructure, applied AI and disciplined strategy evaluation.**
 
 [Website](https://jude-ramcharitar.netlify.app/) · [Email](mailto:j.k.ramcharitar@gmail.com) · [ORCID](https://orcid.org/0009-0004-8190-1958)
 
