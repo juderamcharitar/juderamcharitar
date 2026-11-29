@@ -1,6 +1,6 @@
 <div align="center">
 
-![Jude K. Ramcharitar — trading terminal](assets/trader-banner.svg)
+![Jude K. Ramcharitar — trading terminal](assets/v2-trading-banner.svg)
 
 # Jude Kriel Ramcharitar
 
@@ -8,7 +8,7 @@
 
 Carnegie Mellon University · Business Administration, AI in Business · 2029
 
-*I develop systematic trading ideas, test market signals and build tools for execution, portfolio analysis and risk management.*
+*I build, test and refine systematic trading ideas — from market microstructure and execution logic to portfolio analytics, automation and risk management.*
 
 [Research paper](https://github.com/juderamcharitar/latency-compensating-mm/blob/main/paper_v4/main.pdf) · [Research code](https://github.com/juderamcharitar/latency-compensating-mm) · [Portfolio ↗](https://jude-ramcharitar.netlify.app/) · [Contact](mailto:j.k.ramcharitar@gmail.com)
 
@@ -16,7 +16,29 @@ Carnegie Mellon University · Business Administration, AI in Business · 2029
 
 ---
 
+## Trading systems
+
+<div align="center">
+
+[![J.U.D.E.-Terminal-Showcase](assets/v2-project-1.svg)](https://github.com/juderamcharitar/J.U.D.E.-Terminal-Showcase) [![portfolio-intelligence-dashboard](assets/v2-project-2.svg)](https://github.com/juderamcharitar/portfolio-intelligence-dashboard)
+
+[![options-pricing-lab](assets/v2-project-3.svg)](https://github.com/juderamcharitar/options-pricing-lab) [![micro-exchange-cpp](assets/v2-project-4.svg)](https://github.com/juderamcharitar/micro-exchange-cpp)
+
+</div>
+
+## Trading philosophy
+
+```text
+MARKET OBSERVATION → HYPOTHESIS → BASELINE STRATEGY
+       → SIMULATION / BACKTEST → RISK & ROBUSTNESS
+       → AUTOMATION / MONITORING → SYSTEMATIC ITERATION
+```
+
+I care about **signal quality, execution realism, disciplined testing and whether an idea survives beyond a good-looking backtest**.
+
 ## Project showcase
+
+### Trading, markets and quantitative modeling
 
 | Project | Focus |
 | :--- | :--- |
@@ -26,15 +48,20 @@ Carnegie Mellon University · Business Administration, AI in Business · 2029
 | [Order book imbalance](https://github.com/juderamcharitar/kraken-order-book-imbalance-research) | Market microstructure |
 | [Options pricing](https://github.com/juderamcharitar/options-pricing-lab) | Derivatives modeling |
 | [Portfolio intelligence](https://github.com/juderamcharitar/portfolio-intelligence-dashboard) | Portfolio analytics |
-| [Neural network](https://github.com/juderamcharitar/neural-network-from-scratch) | ML fundamentals |
-| [Fraud detection](https://github.com/juderamcharitar/fraud-detection-laboratory) | Applied ML |
-| [Earnings sentiment](https://github.com/juderamcharitar/earnings-sentiment-lab) | Financial NLP |
-| [Wave equation](https://github.com/juderamcharitar/wave-equation-simulator) | Numerical simulation |
 | [Stochastic lab](https://github.com/juderamcharitar/stochastic-lab) | Stochastic modeling |
 | [Trade arrivals](https://github.com/juderamcharitar/BTCUSDT-Trade-Arrival-Research) | Crypto market research |
 | [Macro event liquidity](https://github.com/juderamcharitar/kraken-btc-macro-event-liquidity) | Event-driven liquidity research |
 
-## Flagship research
+### AI and numerical computing
+
+| Project | Focus |
+| :--- | :--- |
+| [Neural network](https://github.com/juderamcharitar/neural-network-from-scratch) | ML fundamentals |
+| [Fraud detection](https://github.com/juderamcharitar/fraud-detection-laboratory) | Applied ML |
+| [Earnings sentiment](https://github.com/juderamcharitar/earnings-sentiment-lab) | Financial NLP |
+| [Wave equation](https://github.com/juderamcharitar/wave-equation-simulator) | Numerical simulation |
+
+## Edge research
 
 ### [How Much Does Limit Order Book Microstructure Add Beyond Quote Geometry?](https://github.com/juderamcharitar/latency-compensating-mm)
 
@@ -66,41 +93,13 @@ The study compares **gradient-boosted trees and LSTM models** with a simple quot
 
 ---
 
-## How I approach quant research
-
-```text
-MARKET QUESTION
-      │
-      ▼
-DATA + ASSUMPTIONS
-      │
-      ▼
-SIMPLE BASELINE ──► FEATURE ENGINEERING
-      │                      │
-      └──────────┬───────────┘
-                 ▼
-          MODEL COMPARISON
-                 │
-                 ▼
-      TEMPORAL / BLOCKED TESTS
-                 │
-                 ▼
-     LEAKAGE + ROBUSTNESS CHECKS
-                 │
-                 ▼
-       REPRODUCIBLE FINDINGS
-```
-
-I care about **what a model learns, whether the signal survives realistic evaluation, and where the result breaks down**.
-
-
 ## Activity observatory
 
-![Contribution city](assets/activity-city-live.svg)
+![Contribution city](assets/v2-city.svg)
 
-![Quark, activity-based code companion](assets/quark-live.svg)
+![Quark, activity-based code companion](assets/v2-quark.svg)
 
-The city and companion use GitHub contribution data when the scheduled refresh succeeds. Quark's level changes with trailing-year activity.
+The city uses actual GitHub contribution data. Quark, the cyber dragon, evolves with trailing-year activity. Both refresh weekly when the workflow succeeds.
 
 ---
 
@@ -117,11 +116,11 @@ The city and companion use GitHub contribution data when the scheduled refresh s
 
 Financial research, AI, entrepreneurship, and software projects in one place.
 
-![Quantitative trader identity card](assets/trader-identity.svg)
+![Quantitative trader identity card](assets/v2-trader-card.svg)
 
 ## Tools & methods
 
-**Programming:** `Python` · `TypeScript` · `JavaScript`  
+**Programming:** `Python` · `C++` · `TypeScript` · `JavaScript`  
 **Research:** `Gradient-Boosted Trees` · `LSTM` · `Feature Engineering` · `Time-Series Validation`  
 **Engineering:** `Data Pipelines` · `Model Diagnostics` · `Git` · `Reproducible Experiments`  
 **Product:** `React` · `Next.js` · `Tailwind CSS`
