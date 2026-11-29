@@ -2,7 +2,7 @@
 
 ![Jude K. Ramcharitar — trading terminal](assets/v2-trading-banner.svg)
 
-![Stylized ASCII avatar and trader identity](assets/wow-ascii-aligned.svg)
+<table><tr><td align="center" width="46%"><img src="assets/ascii-v5.png" alt="320-column ASCII portrait" width="100%" /></td><td align="center" width="54%"><img src="assets/trader-profile-v5.svg" alt="Trader profile: quantitative trader, systematic strategies, market microstructure, AI-assisted development" width="100%" /></td></tr></table>
 
 # Jude Kriel Ramcharitar
 
@@ -10,7 +10,7 @@
 
 Carnegie Mellon University · Business Administration, AI in Business · 2029
 
-*I build, test and refine systematic trading ideas — from market microstructure and execution logic to portfolio analytics, automation and risk management.*
+*I design quantitative trading systems through AI-assisted development, focusing on strategy formulation, system architecture, experimental validation and risk management.*
 
 [Research paper](https://github.com/juderamcharitar/latency-compensating-mm/blob/main/paper_v4/main.pdf) · [Research code](https://github.com/juderamcharitar/latency-compensating-mm) · [Portfolio ↗](https://jude-ramcharitar.netlify.app/) · [Contact](mailto:j.k.ramcharitar@gmail.com)
 
@@ -122,7 +122,7 @@ Financial research, AI, entrepreneurship, and software projects in one place.
 
 ## Tools & methods
 
-**Programming:** `Python` · `C++` · `TypeScript` · `JavaScript`  
+**Technologies used in AI-assisted builds:** `Python` · `C++` · `TypeScript` · `JavaScript`  
 **Research:** `Gradient-Boosted Trees` · `LSTM` · `Feature Engineering` · `Time-Series Validation`  
 **Engineering:** `Data Pipelines` · `Model Diagnostics` · `Git` · `Reproducible Experiments`  
 **Product:** `React` · `Next.js` · `Tailwind CSS`
