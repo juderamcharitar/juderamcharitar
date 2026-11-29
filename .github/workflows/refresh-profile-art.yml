@@ -1,25 +1,39 @@
 name: Refresh profile artwork
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_quark.py'
+      - 'scripts/test_quark.py'
+      - 'quark/config.json'
+      - '.github/workflows/refresh-profile-art.yml'
   schedule:
-    - cron: '23 8 * * 1'
+    - cron: '23 8 * * *'
 permissions:
   contents: write
+concurrency:
+  group: profile-art-main
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test Quark
+        run: python3 -m unittest discover -s scripts -p test_quark.py
       - name: Generate artwork
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_profile_art.py
-      - name: Publish updated SVGs
+        run: |
+          python3 scripts/update_profile_art.py
+          python3 scripts/update_quark.py
+      - name: Publish updated artwork and state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/v2-city.svg assets/v2-quark.svg
+          git add assets/v2-city.svg assets/quark-dashboard.svg quark/
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh profile artwork"
+            git commit -m "Refresh Quark evolution and contribution city"
             git push
           fi

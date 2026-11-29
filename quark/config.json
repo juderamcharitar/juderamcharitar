@@ -1,0 +1,71 @@
+{
+  "login": "juderamcharitar",
+  "baseline_xp": 446,
+  "stages": [
+    {
+      "xp": 0,
+      "name": "Genesis",
+      "color": "#94a3b8"
+    },
+    {
+      "xp": 50,
+      "name": "Hatchling",
+      "color": "#60a5fa"
+    },
+    {
+      "xp": 100,
+      "name": "Cyber Drake",
+      "color": "#22d3ee"
+    },
+    {
+      "xp": 250,
+      "name": "Stormfang",
+      "color": "#38bdf8"
+    },
+    {
+      "xp": 500,
+      "name": "Thunder Wyvern",
+      "color": "#818cf8"
+    },
+    {
+      "xp": 1000,
+      "name": "Apex Sentinel",
+      "color": "#a78bfa"
+    },
+    {
+      "xp": 2000,
+      "name": "Void Dragon",
+      "color": "#c084fc"
+    },
+    {
+      "xp": 3500,
+      "name": "Celestial Leviathan",
+      "color": "#67e8f9"
+    },
+    {
+      "xp": 5000,
+      "name": "Dragon Sovereign",
+      "color": "#fbbf24"
+    },
+    {
+      "xp": 10000,
+      "name": "The Infinite",
+      "color": "#e0f2fe"
+    }
+  ],
+  "rare_forms": {
+    "Crimson Eclipse": {
+      "streak": 100,
+      "color": "#fb3155"
+    },
+    "Absolute Zero": {
+      "xp": 1000,
+      "color": "#d5f5ff"
+    },
+    "Golden Singularity": {
+      "xp": 10000,
+      "color": "#ffce54"
+    }
+  },
+  "active_form": null
+}

@@ -99,9 +99,9 @@ The study compares **gradient-boosted trees and LSTM models** with a simple quot
 
 ![Contribution city](assets/v2-city.svg)
 
-![Quark, activity-based code companion](assets/v2-quark.svg)
+[![Quark — permanent cyber dragon evolution](assets/quark-dashboard.svg)](quark/README.md)
 
-The city uses actual GitHub contribution data. Quark, the cyber dragon, evolves with trailing-year activity. Both refresh weekly when the workflow succeeds.
+The city uses rolling annual GitHub activity. Quark earns permanent XP from credited contributions and evolves through ten stages. Both refresh daily. [Explore the evolution gallery →](quark/README.md)
 
 ---
 
