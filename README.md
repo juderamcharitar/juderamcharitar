@@ -2,7 +2,7 @@
 
 ![Jude K. Ramcharitar — trading terminal](assets/v2-trading-banner.svg)
 
-![Stylized ASCII avatar and trader identity](assets/wow-ascii-custom.svg)
+![Stylized ASCII avatar and trader identity](assets/wow-ascii-aligned.svg)
 
 # Jude Kriel Ramcharitar
 
