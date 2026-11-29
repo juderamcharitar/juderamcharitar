@@ -2,6 +2,8 @@
 
 ![Jude K. Ramcharitar — trading terminal](assets/v2-trading-banner.svg)
 
+![Stylized ASCII avatar and trader identity](assets/wow-ascii-avatar.svg)
+
 # Jude Kriel Ramcharitar
 
 **QUANTITATIVE TRADER · ALGORITHMIC TRADING · APPLIED AI**
