@@ -96,9 +96,9 @@ I care about **what a model learns, whether the signal survives realistic evalua
 
 ## Activity observatory
 
-![Contribution city](assets/contribution-city.svg)
+![Contribution city](https://raw.githubusercontent.com/juderamcharitar/juderamcharitar/main/assets/contribution-city.svg?v=2)
 
-![Quark, activity-based code companion](assets/code-pet.svg)
+![Quark, activity-based code companion](https://raw.githubusercontent.com/juderamcharitar/juderamcharitar/main/assets/code-pet.svg?v=2)
 
 The city and companion use GitHub contribution data when the scheduled refresh succeeds. Quark's level changes with trailing-year activity.
 
